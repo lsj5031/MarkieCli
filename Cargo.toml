@@ -1,6 +1,6 @@
 [package]
 name = "markie"
-version = "0.6.2"
+version = "0.6.3"
 edition = "2024"
 description = "A pure Rust Markdown to SVG/PNG/PDF renderer with native Mermaid diagrams and LaTeX math"
 license = "MIT"
@@ -10,6 +10,7 @@ readme = "README.md"
 keywords = ["markdown", "svg", "png", "pdf", "mermaid"]
 categories = ["command-line-utilities", "rendering"]
 default-run = "markie"
+exclude = ["demo-*.png","demo-*.svg","demo-*.pdf","docs/explain/*.svg","docs/gallery.html","tests/smoke/*.svg"]
 
 [package.metadata.binstall]
 pkg-url = "{ repo }/releases/download/v{ version }/{ name }-{ target }{ archive-suffix }"

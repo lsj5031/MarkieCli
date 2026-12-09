@@ -2,6 +2,16 @@
 
 All notable changes to MarkieCli will be documented in this file.
 
+## [0.6.3] - 2026-12-09
+
+### Packaging
+
+- Exclude generated demo images, the gallery page, explain SVGs and smoke baselines from the published crate. The crate source drops from about 11 MB of assets to 3.4 MB, so `cargo install markie` downloads less.
+
+### Verification
+
+- `cargo package -p markie --list` lists 107 files, including `src/bin/mermaid.rs` and every theme. No renderer code changed in this release.
+
 ## [0.6.2] - 2026-10-20
 
 ### Fixed
