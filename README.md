@@ -1,4 +1,7 @@
-# Markie
+# markie
+
+`markie` is the command. This repository (`MarkieCli`) and the crate on crates.io
+(`markie`) are the same tool.
 
 Render Markdown and Mermaid diagrams to SVG, PNG, and PDF with a native Rust CLI.
 No browser, Node.js, or Python runtime is required.
@@ -9,6 +12,14 @@ From [demo-all-features.md](demo-all-features.md): [SVG](demo-all-features.svg) 
 [PNG](demo-all-features.png) · [PDF](demo-all-features.pdf).
 
 ## Install
+
+```sh
+cargo install markie
+```
+
+This builds `markie` and `markie-mermaid` from crates.io.
+
+### Prebuilt archives
 
 Download a prebuilt archive from [GitHub Releases](https://github.com/lsj5031/MarkieCli/releases).
 Archives include `markie` and `markie-mermaid` for:
@@ -39,8 +50,8 @@ cd MarkieCli
 cargo install --path . --locked
 ```
 
-`cargo install markie` and `cargo binstall markie` use the version published on
-crates.io; check its version if you need the latest GitHub fixes.
+`cargo binstall markie` downloads the matching prebuilt archive instead of
+building it.
 
 ## Render a document
 
@@ -149,6 +160,24 @@ tables use alt text.
 See the [support and quality guide](docs/engine-quality.md) for precise syntax
 boundaries, image handling, and known layout limitations. Inspect dense tables,
 large diagrams, and complex math at the intended output width.
+
+## vs mermaid-cli
+
+`mermaid-cli` (`mmdc`) renders diagrams with the Mermaid JavaScript library in a
+browser. These numbers come from one Apple Silicon Mac with the same flowchart
+file:
+
+| | `markie` | `mermaid-cli` |
+| --- | --- | --- |
+| Install size on disk | 24 MB, two binaries | 826 MB, 449 MB `node_modules` plus 377 MB Chromium (221 MB more for the headless shell) |
+| Needs on the machine | Nothing at runtime, Rust only to build | Node.js and Chromium |
+| Needs Python | No | No |
+| Command to SVG, first run | 0.49 s | 1.75 s |
+| Command to SVG, later runs | 0.02 s | 0.47 s |
+
+`markie` reads Markdown too, so a document and its diagrams render in one command.
+`mermaid-cli` handles diagram types that `markie` does not support yet, such as
+pie and Gantt charts.
 
 ## Fonts and native exports
 
