@@ -1,10 +1,8 @@
 # markie
 
-`markie` is the command. This repository (`MarkieCli`) and the crate on crates.io
-(`markie`) are the same tool.
-
-Render Markdown and Mermaid diagrams to SVG, PNG, and PDF with a native Rust CLI.
-No browser, Node.js, or Python runtime is required.
+Turn a Markdown file into a picture or a PDF in one command. Diagrams, tables,
+code and math come out as they look in the file, and you need no browser, Node.js
+or Python. The command is `markie`, from this repository and from crates.io.
 
 ![Markdown with code, tables, diagrams, and math](demo-all-features.png)
 
@@ -36,7 +34,8 @@ On Linux and macOS, the installer selects the matching release:
 curl -fsSL https://raw.githubusercontent.com/lsj5031/MarkieCli/master/scripts/install.sh | sh
 ```
 
-It installs into `~/.local/bin`. To choose a version or directory:
+It installs into `~/.local/bin`. If that folder is not on your `PATH`, add it,
+then run `markie --version` to check the install. To choose a version or directory:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/lsj5031/MarkieCli/master/scripts/install.sh | MARKIE_VERSION=0.6.3 INSTALL_DIR="$HOME/.local/bin" sh
