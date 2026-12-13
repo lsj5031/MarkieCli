@@ -39,7 +39,7 @@ curl -fsSL https://raw.githubusercontent.com/lsj5031/MarkieCli/master/scripts/in
 It installs into `~/.local/bin`. To choose a version or directory:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/lsj5031/MarkieCli/master/scripts/install.sh | MARKIE_VERSION=0.6.2 INSTALL_DIR="$HOME/.local/bin" sh
+curl -fsSL https://raw.githubusercontent.com/lsj5031/MarkieCli/master/scripts/install.sh | MARKIE_VERSION=0.6.3 INSTALL_DIR="$HOME/.local/bin" sh
 ```
 
 To build the current source with Rust and a native linker:
