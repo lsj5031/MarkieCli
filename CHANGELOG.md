@@ -2,6 +2,18 @@
 
 All notable changes to MarkieCli will be documented in this file.
 
+## [0.6.4] - 2026-12-14
+
+### Documentation
+
+- Rewrite the README to open with what the tool gives you: a Markdown file becomes a picture or a PDF in one command, with no browser, Node.js or Python.
+- Put `cargo install markie` first in the install section, before the prebuilt archives and the installer script.
+- Add a comparison with `mermaid-cli` covering install size, machine requirements and render times, and note the diagram types `markie` does not support yet.
+
+### Packaging
+
+- Bump the crate to 0.6.4 and pin the README installer example to 0.6.4. No renderer code changed in this release.
+
 ## [0.6.3] - 2026-12-09
 
 ### Packaging
